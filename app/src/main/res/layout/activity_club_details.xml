@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvClubDetailsName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Club Name"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tvClubDetailsDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Description"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tvClubDetailsHours"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Working hours"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tvClubDetailsComputers"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Total computers"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnBookNow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Book Now" />
+
+</LinearLayout>
